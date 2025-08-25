@@ -1,14 +1,24 @@
 # Verve-vue
 
-This template should help get you started developing with Vue 3 in Vite.
+Простой, минималистичный проект-шаблон, который предоставляет базовую структуру и инструментарий для разработки фронтенда с Vue 3 и Vite. Предназначен для использования в теме: сайт для продажи кроссовок. [(Демонстрация сайта)](https://verve-vue-xi.vercel.app/)
 
-## Recommended IDE Setup
+## ✨ Возможности
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+-  Просмотр списка товаров
+-  Фильтрация товара и поиск по названию
+-  Возможно добвыления товара в корзину и избранное
+-  Создание заказа
 
-## Customize configuration
+## ⚙️ Стек
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- Vue 3
+- Vue Router
+- TailwindCSS
+- Axios
+- @formkit/auto-animate
+- Composition API / Options API
+- ESLint
+- Prettier
 
 ## Project Setup
 
